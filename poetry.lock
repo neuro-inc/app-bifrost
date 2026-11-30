@@ -339,14 +339,14 @@ trio = ["trio (>=0.32.0)"]
 
 [[package]]
 name = "apolo-app-types"
-version = "26.11.1"
+version = "26.11.3"
 description = "Apolo Platform App Types."
 optional = false
 python-versions = "<4.0,>=3.11.0"
 groups = ["main"]
 files = [
-    {file = "apolo_app_types-26.11.1-py3-none-any.whl", hash = "sha256:d2c110844d682f7ef7e2fc20015315d9d5b24a3d3a6424a196d9c2b1a663fbc2"},
-    {file = "apolo_app_types-26.11.1.tar.gz", hash = "sha256:9cca882873fad82a809871ac2bddb4f8295b466ae0e40558906e77a89e39ff04"},
+    {file = "apolo_app_types-26.11.3-py3-none-any.whl", hash = "sha256:3539a1406b55ece27f3a5362f9795023ef0a0b21455a6cb1d8925fec321cb347"},
+    {file = "apolo_app_types-26.11.3.tar.gz", hash = "sha256:bf4038015c386c32f995b7623b53cf573743bf3be55e7db5d5b80f7cdb6a97ce"},
 ]
 
 [package.dependencies]
@@ -3323,4 +3323,4 @@ propcache = ">=0.2.1"
 [metadata]
 lock-version = "2.1"
 python-versions = ">=3.14.10,<4.0"
-content-hash = "dd05dfa9b1187d8581c221982c9564d1f0f3aa7ce91bb951ad4e4e6fca685eb7"
+content-hash = "35605e69d0d1fb8d4efac6640a4fd306a415c48597cc2c2961506386adc216cc"
