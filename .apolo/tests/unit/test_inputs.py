@@ -112,7 +112,8 @@ async def test_ingress_has_no_nested_ingress_maps(setup_clients, minimal_inputs)
     assert ingress["hosts"][0]["host"] == f"bifrost--{APP_ID}.apps.some.org.neu.ro"
     assert ingress["annotations"] == {
         "traefik.ingress.kubernetes.io/router.middlewares": (
-            "platform-platform-control-plane-ingress-auth@kubernetescrd"
+            "platform-platform-control-plane-ingress-auth@kubernetescrd,"
+            "platform-platform-control-plane-token-filter@kubernetescrd"
         )
     }
 

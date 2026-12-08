@@ -58,7 +58,7 @@
       "enabled": true,
       "className": "traefik",
       "annotations": {
-        "traefik.ingress.kubernetes.io/router.middlewares": "platform-platform-control-plane-ingress-auth@kubernetescrd"
+        "traefik.ingress.kubernetes.io/router.middlewares": "platform-platform-control-plane-ingress-auth@kubernetescrd,platform-platform-control-plane-token-filter@kubernetescrd"
       },
       "hosts": [
         {
